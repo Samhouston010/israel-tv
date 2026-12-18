@@ -1,12 +1,12 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="Keshet 12" tvg-logo="https://cdn.jsdelivr.net/gh/Samhouston010/israel-tv@main/logos/keshet12.png" group-title="Israel",Keshet 12
-https://mako-streaming.akamaized.net/direct/hls/live/2033791/k12/index.m3u8?hdnea=st%3D1797619000%7Eexp%3D1797619900%7Eacl%3D%2F*%7Ehmac%3Daf114bbc76f646b27be44e4133082a5a09c64bbb55a220212e6d55aac4e9e282
+https://mako-streaming.akamaized.net/direct/hls/live/2033791/k12/index.m3u8?hdnea=st%3D1797632576%7Eexp%3D1797633476%7Eacl%3D%2F*%7Ehmac%3D93b99d1969a1227d4d4b34a3cbb9f57c812a32be7622d80d74f6281062cfcb12
 #EXTINF:-1 tvg-name="Keshet 12 DVR" tvg-logo="https://cdn.jsdelivr.net/gh/Samhouston010/israel-tv@main/logos/keshet12.png" group-title="Israel",Keshet 12 DVR
-https://mako-streaming.akamaized.net/direct/hls/live/2033791/k12dvr/index.m3u8?hdnea=st%3D1797619000%7Eexp%3D1797619900%7Eacl%3D%2F*%7Ehmac%3Daf114bbc76f646b27be44e4133082a5a09c64bbb55a220212e6d55aac4e9e282
+https://mako-streaming.akamaized.net/direct/hls/live/2033791/k12dvr/index.m3u8?hdnea=st%3D1797632576%7Eexp%3D1797633476%7Eacl%3D%2F*%7Ehmac%3D93b99d1969a1227d4d4b34a3cbb9f57c812a32be7622d80d74f6281062cfcb12
 #EXTINF:-1 tvg-name="N12 News" tvg-logo="https://cdn.jsdelivr.net/gh/Samhouston010/israel-tv@main/logos/keshet12.png" group-title="Israel",N12 News
-https://mako-streaming.akamaized.net/n12/hls/live/2103938/k12/index.m3u8?hdnea=st%3D1797619001%7Eexp%3D1797619901%7Eacl%3D%2F*%7Ehmac%3Df56ac7df6444f9999c498efe3c39bbcc255faf50d0ae404730b8d1e36cbbf9d1
+https://mako-streaming.akamaized.net/n12/hls/live/2103938/k12/index.m3u8?hdnea=st%3D1797632577%7Eexp%3D1797633477%7Eacl%3D%2F*%7Ehmac%3D88f3cb8d28627b811e97ead8b1629cbb1912629361f38ff6ac9a0468633dc7b3
 #EXTINF:-1 tvg-name="Keshet 12 CC" tvg-logo="https://cdn.jsdelivr.net/gh/Samhouston010/israel-tv@main/logos/keshet12.png" group-title="Israel",Keshet 12 CC
-https://mako-streaming.akamaized.net/direct/hls/live/2035325/k12cc/index.m3u8?hdnea=st%3D1797619001%7Eexp%3D1797619901%7Eacl%3D%2F*%7Ehmac%3Df56ac7df6444f9999c498efe3c39bbcc255faf50d0ae404730b8d1e36cbbf9d1
+https://mako-streaming.akamaized.net/direct/hls/live/2035325/k12cc/index.m3u8?hdnea=st%3D1797632577%7Eexp%3D1797633477%7Eacl%3D%2F*%7Ehmac%3D88f3cb8d28627b811e97ead8b1629cbb1912629361f38ff6ac9a0468633dc7b3
 #EXTINF:-1 tvg-name="Kan 11" tvg-logo="https://raw.githubusercontent.com/picons/picons/master/build-source/logos/kan11.default.svg" group-title="Israel",Kan 11
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="Kan 11 HD" tvg-logo="https://raw.githubusercontent.com/picons/picons/master/build-source/logos/kan11.default.svg" group-title="Israel",Kan 11 HD
